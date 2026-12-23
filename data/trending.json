@@ -1,451 +1,435 @@
 {
   "schema_version": 1,
   "source": "github-trending",
-  "generated_at": "2026-12-23T11:25:26.579265+00:00",
+  "generated_at": "2026-12-23T18:57:31.986447+00:00",
   "periods": {
     "daily": {
       "source_url": "https://github.com/trending?since=daily",
-      "attempted_at": "2026-12-23T11:25:26.579265+00:00",
+      "attempted_at": "2026-12-23T18:57:31.986447+00:00",
       "status": "completed",
-      "fetched_at": "2026-12-23T11:25:26.579265+00:00",
+      "fetched_at": "2026-12-23T18:57:31.986447+00:00",
       "items": [
         {
           "repo": "NVIDIA/NOCA",
           "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-          "stars": 10020,
-          "forks": 843,
+          "stars": 10806,
+          "forks": 894,
           "rank": 1,
           "period_stars": 2976
         },
         {
           "repo": "google/GNM",
           "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-          "stars": 8663,
-          "forks": 779,
+          "stars": 8875,
+          "forks": 794,
           "rank": 2,
           "period_stars": 1059
         },
         {
           "repo": "deepseek-ai/3FS",
           "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-          "stars": 12379,
-          "forks": 1304,
+          "stars": 12483,
+          "forks": 1311,
           "rank": 3,
           "period_stars": 494
         },
         {
           "repo": "google/skills",
           "description": "Agent Skills for Google products and technologies",
-          "stars": 26953,
-          "forks": 2247,
+          "stars": 27093,
+          "forks": 2256,
           "rank": 4,
           "period_stars": 430
         },
         {
-          "repo": "sickn33/agentic-awesome-skills",
-          "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-          "stars": 54492,
-          "forks": 7795,
-          "rank": 5,
-          "period_stars": 539
-        },
-        {
           "repo": "HKUDS/Vibe-Trading",
           "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-          "stars": 42806,
-          "forks": 6775,
-          "rank": 6,
+          "stars": 43048,
+          "forks": 6789,
+          "rank": 5,
           "period_stars": 744
         },
         {
           "repo": "NVIDIA/garak",
           "description": "the LLM vulnerability scanner",
-          "stars": 12728,
-          "forks": 1890,
-          "rank": 7,
+          "stars": 12854,
+          "forks": 1896,
+          "rank": 6,
           "period_stars": 508
         },
         {
           "repo": "google-research/harness2",
           "description": "",
-          "stars": 32773,
-          "forks": 3222,
-          "rank": 8,
+          "stars": 32968,
+          "forks": 3235,
+          "rank": 7,
           "period_stars": 839
         },
         {
           "repo": "alibaba/open-code-review",
           "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-          "stars": 60202,
-          "forks": 4664,
-          "rank": 9,
+          "stars": 60296,
+          "forks": 4676,
+          "rank": 8,
           "period_stars": 419
         },
         {
           "repo": "openhackai/OpenHack",
           "description": "The #1 Open Source Pentest Harness",
-          "stars": 5386,
-          "forks": 823,
-          "rank": 10,
+          "stars": 5640,
+          "forks": 844,
+          "rank": 9,
           "period_stars": 821
         },
         {
           "repo": "MengTo/Skills",
           "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-          "stars": 13400,
-          "forks": 1403,
-          "rank": 11,
+          "stars": 13583,
+          "forks": 1417,
+          "rank": 10,
           "period_stars": 571
         },
         {
           "repo": "1jehuang/jcode",
           "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-          "stars": 23855,
-          "forks": 2783,
-          "rank": 12,
+          "stars": 23924,
+          "forks": 2786,
+          "rank": 11,
           "period_stars": 269
         },
         {
           "repo": "twbs/bootstrap",
           "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-          "stars": 175530,
-          "forks": 78590,
-          "rank": 13,
+          "stars": 175611,
+          "forks": 78596,
+          "rank": 12,
           "period_stars": 310
         },
         {
           "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
           "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-          "stars": 167906,
-          "forks": 17552,
-          "rank": 14,
+          "stars": 168322,
+          "forks": 17586,
+          "rank": 13,
           "period_stars": 1255
         },
         {
           "repo": "fastrepl/anarlog",
           "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-          "stars": 13533,
-          "forks": 1018,
-          "rank": 15,
+          "stars": 13720,
+          "forks": 1030,
+          "rank": 14,
           "period_stars": 648
         },
         {
           "repo": "earendil-works/pi",
           "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-          "stars": 128768,
-          "forks": 16738,
-          "rank": 16,
+          "stars": 128898,
+          "forks": 16756,
+          "rank": 15,
           "period_stars": 534
         },
         {
           "repo": "Jakubantalik/transitions.dev",
           "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
-          "stars": 7694,
-          "forks": 360,
-          "rank": 17,
+          "stars": 7838,
+          "forks": 368,
+          "rank": 16,
           "period_stars": 495
         },
         {
           "repo": "vitejs/vite",
           "description": "Next generation frontend tooling. It's fast!",
-          "stars": 84915,
-          "forks": 9342,
-          "rank": 18,
+          "stars": 84995,
+          "forks": 9351,
+          "rank": 17,
           "period_stars": 291
         },
         {
           "repo": "Leonxlnx/cinetic",
           "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-          "stars": 11051,
-          "forks": 679,
-          "rank": 19,
+          "stars": 11391,
+          "forks": 705,
+          "rank": 18,
           "period_stars": 1287
         },
         {
           "repo": "hacksider/Deep-Live-Cam",
           "description": "real time face swap and one-click video deepfake with only a single image",
-          "stars": 101139,
-          "forks": 14784,
-          "rank": 20,
+          "stars": 101381,
+          "forks": 14806,
+          "rank": 19,
           "period_stars": 858
         }
       ]
     },
     "weekly": {
       "source_url": "https://github.com/trending?since=weekly",
-      "attempted_at": "2026-12-23T11:25:26.579265+00:00",
+      "attempted_at": "2026-12-23T18:57:31.986447+00:00",
       "status": "completed",
-      "fetched_at": "2026-12-23T11:25:26.579265+00:00",
+      "fetched_at": "2026-12-23T18:57:31.986447+00:00",
       "items": [
         {
           "repo": "Leonxlnx/cinetic",
           "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-          "stars": 11050,
-          "forks": 679,
+          "stars": 11393,
+          "forks": 705,
           "rank": 1,
           "period_stars": 8028
         },
         {
           "repo": "openai/plugins",
           "description": "OpenAI Plugins",
-          "stars": 12870,
-          "forks": 1501,
+          "stars": 12913,
+          "forks": 1505,
           "rank": 2,
           "period_stars": 3920
         },
         {
           "repo": "shanraisshan/claude-code-best-practice",
           "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-          "stars": 75304,
-          "forks": 7288,
+          "stars": 75390,
+          "forks": 7297,
           "rank": 3,
           "period_stars": 5211
         },
         {
           "repo": "BitterSecurity/Decepticon",
           "description": "Autonomous Hacking Agent for Red Team",
-          "stars": 22876,
-          "forks": 3889,
+          "stars": 23068,
+          "forks": 3920,
           "rank": 4,
           "period_stars": 7614
         },
         {
           "repo": "deepseek-ai/3FS",
           "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-          "stars": 12379,
-          "forks": 1304,
+          "stars": 12484,
+          "forks": 1311,
           "rank": 5,
           "period_stars": 1383
         },
         {
           "repo": "danieldaeschle/rusty-teams",
           "description": "A fast, native Microsoft Teams chat client.",
-          "stars": 3811,
-          "forks": 414,
+          "stars": 3837,
+          "forks": 418,
           "rank": 6,
           "period_stars": 2253
         },
         {
           "repo": "Ray-lea/Argus",
           "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-          "stars": 33779,
-          "forks": 1112,
+          "stars": 34380,
+          "forks": 1121,
           "rank": 7,
           "period_stars": 11708
         },
         {
           "repo": "google-gemini/gemini-skills",
           "description": "Skills for the Gemini API, SDK and model/agent interactions",
-          "stars": 7830,
-          "forks": 774,
+          "stars": 7867,
+          "forks": 777,
           "rank": 8,
           "period_stars": 2379
         },
         {
           "repo": "twobirdsfly/Hentai-Park",
           "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-          "stars": 24721,
-          "forks": 2403,
+          "stars": 24860,
+          "forks": 2413,
           "rank": 9,
           "period_stars": 7768
         },
         {
           "repo": "fastrepl/anarlog",
           "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-          "stars": 13533,
-          "forks": 1018,
+          "stars": 13720,
+          "forks": 1030,
           "rank": 10,
           "period_stars": 2823
         },
         {
           "repo": "mattpocock/skills",
           "description": "Skills for Real Engineers. Straight from my .agents directory.",
-          "stars": 355827,
-          "forks": 30135,
+          "stars": 356100,
+          "forks": 30155,
           "rank": 11,
           "period_stars": 7707
         },
         {
           "repo": "commaai/openpilot",
           "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-          "stars": 66613,
-          "forks": 11694,
+          "stars": 66638,
+          "forks": 11696,
           "rank": 12,
           "period_stars": 2160
         },
         {
-          "repo": "sickn33/agentic-awesome-skills",
-          "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-          "stars": 54492,
-          "forks": 7795,
-          "rank": 13,
-          "period_stars": 2515
-        },
-        {
           "repo": "horizon-rust/horizon",
           "description": "Minecraft 26.3 rewritten in Rust.",
-          "stars": 15866,
-          "forks": 2638,
-          "rank": 14,
+          "stars": 15934,
+          "forks": 2649,
+          "rank": 13,
           "period_stars": 2217
         },
         {
           "repo": "0x4m4/hexstrike-ai",
           "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-          "stars": 16489,
-          "forks": 3366,
-          "rank": 15,
+          "stars": 16529,
+          "forks": 3372,
+          "rank": 14,
           "period_stars": 1867
         },
         {
           "repo": "HKUDS/Vibe-Trading",
           "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-          "stars": 42804,
-          "forks": 6775,
-          "rank": 16,
+          "stars": 43050,
+          "forks": 6789,
+          "rank": 15,
           "period_stars": 2103
         }
       ]
     },
     "monthly": {
       "source_url": "https://github.com/trending?since=monthly",
-      "attempted_at": "2026-12-23T11:25:26.579265+00:00",
+      "attempted_at": "2026-12-23T18:57:31.986447+00:00",
       "status": "completed",
-      "fetched_at": "2026-12-23T11:25:26.579265+00:00",
+      "fetched_at": "2026-12-23T18:57:31.986447+00:00",
       "items": [
         {
           "repo": "BaaRai/ARTEX",
           "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-          "stars": 50316,
-          "forks": 18157,
+          "stars": 50625,
+          "forks": 18257,
           "rank": 1,
           "period_stars": 34089
         },
         {
           "repo": "openai/plugins",
           "description": "OpenAI Plugins",
-          "stars": 12870,
-          "forks": 1501,
+          "stars": 12913,
+          "forks": 1505,
           "rank": 2,
           "period_stars": 4790
         },
         {
           "repo": "elementalsouls/Claude-BugHunter",
           "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-          "stars": 40487,
-          "forks": 3517,
+          "stars": 40556,
+          "forks": 3521,
           "rank": 3,
           "period_stars": 23986
         },
         {
           "repo": "p-e-w/heretic",
           "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-          "stars": 49679,
-          "forks": 11231,
+          "stars": 49714,
+          "forks": 11259,
           "rank": 4,
           "period_stars": 7277
         },
         {
           "repo": "stablyai/orca",
           "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-          "stars": 206685,
-          "forks": 13423,
+          "stars": 207497,
+          "forks": 13474,
           "rank": 5,
           "period_stars": 72467
         },
         {
           "repo": "mvanhorn/last30days-skill",
           "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-          "stars": 86958,
-          "forks": 7746,
+          "stars": 87048,
+          "forks": 7753,
           "rank": 6,
           "period_stars": 14720
         },
         {
           "repo": "VoltAgent/awesome-design-md",
           "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-          "stars": 144676,
-          "forks": 15528,
+          "stars": 144877,
+          "forks": 15540,
           "rank": 7,
           "period_stars": 16063
         },
         {
           "repo": "pingdotgg/t3code",
           "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-          "stars": 109313,
-          "forks": 18136,
+          "stars": 109667,
+          "forks": 18181,
           "rank": 8,
           "period_stars": 38900
         },
         {
           "repo": "mksglu/context-mode",
           "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-          "stars": 44048,
-          "forks": 2898,
+          "stars": 44123,
+          "forks": 2908,
           "rank": 9,
           "period_stars": 9706
         },
         {
           "repo": "cursor/plugins",
           "description": "Cursor plugin specification and official plugins",
-          "stars": 27281,
-          "forks": 2977,
+          "stars": 27355,
+          "forks": 2983,
           "rank": 10,
           "period_stars": 8970
         },
         {
           "repo": "MengTo/Skills",
           "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-          "stars": 13400,
-          "forks": 1403,
+          "stars": 13583,
+          "forks": 1417,
           "rank": 11,
           "period_stars": 4888
         },
         {
           "repo": "HKUDS/CLI-Anything",
           "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-          "stars": 75459,
-          "forks": 6812,
+          "stars": 75534,
+          "forks": 6822,
           "rank": 12,
           "period_stars": 13189
         },
         {
           "repo": "google-labs-code/stitch-skills",
           "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-          "stars": 18797,
-          "forks": 1663,
+          "stars": 18830,
+          "forks": 1664,
           "rank": 13,
           "period_stars": 7174
         },
         {
           "repo": "lemomo-ai/lemo-opuscar",
           "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-          "stars": 32331,
-          "forks": 4302,
+          "stars": 32478,
+          "forks": 4319,
           "rank": 14,
           "period_stars": 12372
         },
         {
           "repo": "anthropics/skills",
           "description": "Public repository for Agent Skills",
-          "stars": 211111,
-          "forks": 24642,
+          "stars": 211250,
+          "forks": 24654,
           "rank": 15,
           "period_stars": 12610
         },
         {
           "repo": "obra/superpowers",
           "description": "An agentic skills framework & software development methodology that works.",
-          "stars": 342624,
-          "forks": 30342,
+          "stars": 342809,
+          "forks": 30354,
           "rank": 16,
           "period_stars": 20925
         },
         {
           "repo": "heygen-com/hyperframes",
           "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-          "stars": 112526,
-          "forks": 10586,
+          "stars": 112758,
+          "forks": 10616,
           "rank": 17,
           "period_stars": 24312
         }
