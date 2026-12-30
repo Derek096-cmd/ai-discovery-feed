@@ -1,139 +1,139 @@
 {
   "schema_version": 1,
   "source": "github-trending",
-  "generated_at": "2026-12-30T16:19:07.965982+00:00",
+  "generated_at": "2026-12-30T22:01:33.917801+00:00",
   "periods": {
     "daily": {
       "source_url": "https://github.com/trending?since=daily",
-      "attempted_at": "2026-12-30T16:19:07.965982+00:00",
+      "attempted_at": "2026-12-30T22:01:33.917801+00:00",
       "status": "completed",
-      "fetched_at": "2026-12-30T16:19:07.965982+00:00",
+      "fetched_at": "2026-12-30T22:01:33.917801+00:00",
       "items": [
         {
           "repo": "cursor/plugins",
           "description": "Cursor plugin specification and official plugins",
-          "stars": 32139,
-          "forks": 3402,
+          "stars": 32515,
+          "forks": 3434,
           "rank": 1,
           "period_stars": 2631
         },
         {
           "repo": "0x0funky/agent-sprite-forge",
           "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-          "stars": 14506,
-          "forks": 1166,
+          "stars": 14689,
+          "forks": 1184,
           "rank": 2,
           "period_stars": 2252
         },
         {
           "repo": "mattpocock/skills",
           "description": "Skills for Real Engineers. Straight from my .agents directory.",
-          "stars": 362005,
-          "forks": 30612,
+          "stars": 362269,
+          "forks": 30633,
           "rank": 3,
           "period_stars": 1703
         },
         {
           "repo": "OpenBMB/VoxCPM",
           "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
-          "stars": 46474,
-          "forks": 5264,
+          "stars": 46629,
+          "forks": 5282,
           "rank": 4,
           "period_stars": 487
         },
         {
           "repo": "pbakaus/impeccable",
           "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-          "stars": 133722,
-          "forks": 8183,
+          "stars": 133911,
+          "forks": 8196,
           "rank": 5,
           "period_stars": 1077
         },
         {
           "repo": "BitterSecurity/Decepticon",
           "description": "Autonomous Hacking Agent for Red Team",
-          "stars": 31593,
-          "forks": 5547,
+          "stars": 31950,
+          "forks": 5616,
           "rank": 6,
           "period_stars": 2028
         },
         {
           "repo": "infiniflow/ragflow",
           "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-          "stars": 97077,
-          "forks": 11903,
+          "stars": 97168,
+          "forks": 11912,
           "rank": 7,
           "period_stars": 626
         },
         {
           "repo": "thisnick/agent-wechat",
           "description": "Paused. Updates: thisnick.me/updates",
-          "stars": 5749,
-          "forks": 2317,
+          "stars": 5767,
+          "forks": 2328,
           "rank": 8,
           "period_stars": 978
         },
         {
           "repo": "coreyhaines31/marketingskills",
           "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-          "stars": 69729,
-          "forks": 10464,
+          "stars": 69867,
+          "forks": 10480,
           "rank": 9,
-          "period_stars": 375
+          "period_stars": 409
         },
         {
           "repo": "opendatalab/MinerU",
           "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-          "stars": 89439,
-          "forks": 7212,
+          "stars": 89621,
+          "forks": 7223,
           "rank": 10,
           "period_stars": 487
         },
         {
           "repo": "firecrawl/firecrawl",
           "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-          "stars": 226040,
-          "forks": 11787,
+          "stars": 226290,
+          "forks": 11800,
           "rank": 11,
           "period_stars": 504
         },
         {
           "repo": "obra/superpowers",
           "description": "An agentic skills framework & software development methodology that works.",
-          "stars": 345936,
-          "forks": 30647,
+          "stars": 346064,
+          "forks": 30659,
           "rank": 12,
           "period_stars": 584
         },
         {
           "repo": "physicsdolphin/nv-uefi-unlocker",
-          "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-          "stars": 5427,
-          "forks": 431,
+          "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+          "stars": 5731,
+          "forks": 445,
           "rank": 13,
           "period_stars": 1217
         },
         {
           "repo": "yushui2022/Moltskin-Browser",
           "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-          "stars": 2649,
-          "forks": 416,
+          "stars": 2769,
+          "forks": 423,
           "rank": 14,
           "period_stars": 600
         },
         {
           "repo": "NousResearch/hermes-agent",
           "description": "The agent that grows with you",
-          "stars": 277999,
-          "forks": 63906,
+          "stars": 278148,
+          "forks": 63936,
           "rank": 15,
           "period_stars": 779
         },
         {
           "repo": "togg53192-cmd/jailbreaks",
           "description": "LIST OF ALL MY JAILBREAKS",
-          "stars": 32589,
-          "forks": 6756,
+          "stars": 32846,
+          "forks": 6800,
           "rank": 16,
           "period_stars": 1158
         }
@@ -141,111 +141,111 @@
     },
     "weekly": {
       "source_url": "https://github.com/trending?since=weekly",
-      "attempted_at": "2026-12-30T16:19:07.965982+00:00",
+      "attempted_at": "2026-12-30T22:01:33.917801+00:00",
       "status": "completed",
-      "fetched_at": "2026-12-30T16:19:07.965982+00:00",
+      "fetched_at": "2026-12-30T22:01:33.917801+00:00",
       "items": [
         {
           "repo": "Thysrael/Horizon",
           "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-          "stars": 24442,
-          "forks": 3151,
+          "stars": 24529,
+          "forks": 3160,
           "rank": 1,
           "period_stars": 7285
         },
         {
           "repo": "0x0funky/agent-sprite-forge",
           "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-          "stars": 14506,
-          "forks": 1166,
+          "stars": 14689,
+          "forks": 1184,
           "rank": 2,
           "period_stars": 5225
         },
         {
           "repo": "kalil0321/reverse-api-engineer",
           "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-          "stars": 15897,
-          "forks": 1481,
+          "stars": 16035,
+          "forks": 1489,
           "rank": 3,
           "period_stars": 8120
         },
         {
           "repo": "NVIDIA/NOCA",
           "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-          "stars": 14867,
-          "forks": 1345,
+          "stars": 14950,
+          "forks": 1360,
           "rank": 4,
           "period_stars": 7007
         },
         {
           "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
           "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-          "stars": 176425,
-          "forks": 18227,
+          "stars": 176577,
+          "forks": 18241,
           "rank": 5,
           "period_stars": 8920
         },
         {
           "repo": "Panniantong/Agent-Reach",
           "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-          "stars": 131092,
-          "forks": 11755,
+          "stars": 131210,
+          "forks": 11763,
           "rank": 6,
           "period_stars": 6938
         },
         {
           "repo": "opendatalab/MinerU",
           "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-          "stars": 89438,
-          "forks": 7211,
+          "stars": 89621,
+          "forks": 7223,
           "rank": 7,
           "period_stars": 3455
         },
         {
           "repo": "sergebulaev/linkedin-skills",
           "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-          "stars": 9538,
-          "forks": 1227,
+          "stars": 9589,
+          "forks": 1230,
           "rank": 8,
           "period_stars": 2594
         },
         {
           "repo": "hacksider/Deep-Live-Cam",
           "description": "real time face swap and one-click video deepfake with only a single image",
-          "stars": 103487,
-          "forks": 14988,
+          "stars": 103533,
+          "forks": 14989,
           "rank": 9,
           "period_stars": 2906
         },
         {
           "repo": "anhao/ai-pose-gallery-zh",
           "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
-          "stars": 13312,
-          "forks": 3385,
+          "stars": 13351,
+          "forks": 3392,
           "rank": 10,
           "period_stars": 2195
         },
         {
           "repo": "Gamer92000/echo-dot-assist",
           "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-          "stars": 4642,
-          "forks": 418,
+          "stars": 4682,
+          "forks": 422,
           "rank": 11,
           "period_stars": 1641
         },
         {
           "repo": "BitterSecurity/Decepticon",
           "description": "Autonomous Hacking Agent for Red Team",
-          "stars": 31590,
-          "forks": 5547,
+          "stars": 31950,
+          "forks": 5616,
           "rank": 12,
           "period_stars": 7201
         },
         {
           "repo": "Leonxlnx/cinetic",
           "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-          "stars": 16232,
-          "forks": 1045,
+          "stars": 16335,
+          "forks": 1049,
           "rank": 13,
           "period_stars": 5743
         }
@@ -253,8 +253,8 @@
     },
     "monthly": {
       "source_url": "https://github.com/trending?since=monthly",
-      "attempted_at": "2026-12-30T16:19:07.965982+00:00",
-      "status": "completed",
+      "attempted_at": "2026-12-30T22:01:33.917801+00:00",
+      "status": "failed",
       "fetched_at": "2026-12-30T16:19:07.965982+00:00",
       "items": [
         {
